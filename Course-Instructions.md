@@ -2,9 +2,9 @@ This book is spread across two courses, Geocomputation III and AGDS II. Generall
 
 ## Where
 
-For Geocomputation III the course is held in one of the computer classes. Which room is to be determined before the semester. Check with Stefan Wunderle before each semester. AGDS II requires students to provide their own computers.
+For Geocomputation III the course is held in one of the computer classes. Which room is to be determined before the semester. Check with Stefan Wunderle before each semester. AGDS II requires students to provide their own computers - and instructions for this course are communicated elsewhere.
 
-The computer classes aren't always up to date with respect to packages. It is key to contact Saliba (or IT in general) to sort out any conflicts and issues beforehand. Every computer must be verified, twice. After an initial check before the course, return and check again if package installs are persistent. It is best to use a small script to batch install all packages.
+The computer classes aren't always up to date with respect to packages. It is key to contact Saliba (or IT in general) to sort out any conflicts and issues beforehand. Every computer must be verified, twice. After an initial check, return and check again if package installs are persistent. It is best to use a small script to batch install all packages.
 
 ## What
 
