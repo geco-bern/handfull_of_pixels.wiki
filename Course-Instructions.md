@@ -21,7 +21,7 @@ Basic skills to acquire are:
 - basic geographic manipulations (cropping, resampling, ...)
 - basic (band) math and summary statistics on the data
 
-Stretch goals would be the application of a custom function on a data cube (i.e. chapter 5). The latter depends on the group of students, and their experience.
+Stretch goals would be the application of a custom function on a data cube (i.e. chapter 5). The latter depends on the group of students, and their experience. The examples use phenology as it is accessible, relatable and easily linked to biogeography.
 
 #### Mentoring
 
